@@ -54,8 +54,8 @@ Drone routing simulator across connected zones. Minimizes simulation turns using
 
 <div align="center">
 
-![Arthur's GitHub stats](https://github-readme-stats.vercel.app/api?username=artcolom-dev&show_icons=true&theme=tokyonight&hide_border=true)
+![streak](https://streak-stats.demolab.com?user=artcolom-dev&theme=tokyonight&hide_border=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=artcolom-dev&layout=compact&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=artcolom-dev&theme=tokyonight)
 
 </div>
