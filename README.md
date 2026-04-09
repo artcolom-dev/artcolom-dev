@@ -28,7 +28,7 @@ C and Python are my main languages, going through 42's curriculum. I've also shi
 ## Experience 💼
 
 **C# Developer** — [AuraSide](https://www.linkedin.com/company/auraside/) *(Apr 2023 – Sep 2023 · Remote)*  
-Junior dev working on [Hone](https://hon.gg/) — a PC optimization tool for gamers. C#, Batch scripting, and PowerShell.
+Junior dev worked on [Hone](https://hone.gg/) — a PC optimization tool for gamers. C#, Batch scripting, and PowerShell.
 
 **Visual Basic Developer** — OptiDows *(Jan 2018 – Feb 2019 · Self-employed)*  
 Built OptiDows, a Windows debloat & optimization tool. Handles bloatware removal, background process management, and network tuning. VB.NET + Bunifu UI.
